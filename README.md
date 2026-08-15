@@ -1,3 +1,5 @@
+
+
 # ASRock-Z370m-ITX/ac
 
 
@@ -113,7 +115,7 @@ iMessage和FaceTime的修复可以参考这篇[文章](https://younglele.cn/fix-
 
 ## 蓝牙
 
-Blutbooth ok! 👌
+Bluetooth ok! 👌
 [10.14驱动方式](https://blog.daliansky.net/Broadcom-BCM94352z-DW1560-drive-new-posture.html)
 
 10.15 的驱动方式与上面的不同，新增了一个`BrcmBluetoothInjector.kext`
@@ -155,7 +157,6 @@ id设为1
 ## 显卡
 
 ![显卡](./pic/card.png)
-
 
 
 
